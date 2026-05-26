@@ -63,20 +63,22 @@
      </section>
 
      <!--Produtos-->
-     <section id="produtos">
-      <h2>Catálago de instrumentos</h2>
-    
-      <article>
-        <h3>Guitarra Eletrica Stratocaster</h3>
+     <section id="produtos" class="container" style="background-color: #eeeeee;">
+      <h2 class="tituloSecao">Catálago de instrumentos</h2>
+      <div  class="gradeprodutos">
+      <article class="cartaoproduto">
+        <h3 class="nomeproduto">Guitarra Eletrica Stratocaster</h3>
         <img 
         src="https://images.unsplash.com/photo-1606043357323-69163e39abfc?" 
         alt="Guitarra Eletrica Stratocaster"
         width="600"
+        style="border: radius 4px; ; 
+        margin-bottom: 1rem;"
         >
         <p>
           <strong>Marca: </strong>Fender
         </p>
-        <p>Guitarra classica de alta perfumance, ideal para o rock e blues.</p>
+        <p style="color: #d32f2f; font: weight 1.2em;">Guitarra classica de alta perfumance, ideal para o rock e blues.</p>
         <p><em>Preço: R$ 3.500,00</em></p>
         <a href="#">Adicinar ao Carrinho</a>
       </article>
@@ -104,7 +106,7 @@
       <p>
         "A bateria chegou super rapido aqui em Cuiaba e perfeitamente embalada. O som é impecavel"
       </p>
-      <footer>- <cite>Maria cecilia, Baterista</cite></footer>
+      <footer>- <cite>camily vitoria, Baterista</cite></footer>
     </blockquote>
     <br>
      <blockquote>
@@ -113,26 +115,38 @@
       </p>
       <footer>- <cite>Caleb Aragão, Estudante de Musica.</cite></footer>
     </blockquote>
+      </div>
      </section>
 
      <!--Seção Contato-->
-     <section id="contato">
-     <h2>fale conosco</h2>
-     <p>
+     <section id="contato" class="container" style="background-color: #eceff1;">
+     <h2 class="tituloSecao">fale conosco</h2>
+     <p  style="text-align: center;margin-bottom: 2rem;"></p>
       Tem duvidas sobre algum instrumento? Mande uma mensagem ou venha nos visitar.
-     </p>
-     <address>
+    <div style="max-width: 600px; margin 0 auto; background-color: #ffffff; padding: 2rem;
+    border-radius: 8px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);">
       <p>
+
         <strong>Loja fisica: </strong>Centro Historico, Cuiaba-MT
       </p>
      </address>
      <form action="#">
-    <label for="nome completo">Nome Completo</label>
-    <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+    <label for="nome completo" style="font-weight: bold;">Nome Completo</label>
+    <input type="text" name="nome"
+     id="nome"
+     placeholder="Digite seu nome" 
+     required
+     style="width: 100; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px;
+     solid #cccccc;"
+     >
     <br><br>
     <label for="email">E-mail</label>
     <br>
-    <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+    <input type="email" 
+    name="email" 
+    id="email"
+     placeholder="Digite seu e-mail" 
+     required>
     <br><br>
     <label for="departamento">Departamento</label>
     <br>
@@ -149,6 +163,7 @@
     <br><br>
     <button type="submit">Enviar Mensagem</button>
      </form>
+    </div>
      </section>
    </main>
 
