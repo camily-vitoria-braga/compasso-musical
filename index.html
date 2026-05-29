@@ -4,6 +4,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Compasso Musical - Loja de Intrumento Musical</title>
+    <style>
+      .botapPrincipal{
+        display: inline-block;
+        background-color: #d32f2f;
+        color: #ffffff;
+        padding: 0.8rem 1.5rem;
+        border-radius: 4px;
+        font-weight: bold;
+        margin-top: 1rem;
+      }
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fa;
+        color: #333333;
+        line-height: 1.6;
+      }
+      h1,h2,h3{
+        color: #1a1a1a;
+        margin-bottom: 1rem;
+      }
+      p{
+        margin-bottom: 1rem;
+      }
+      
+      a{
+        text-decoration: none;
+        color: inherit;
+      }
+
+      ul{
+        list-style: none;
+      }
+
+      .cabecalhoPrincipal{
+        background-color: #ffffff;
+        padding: 1.5rem,5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .nomelogo{
+        font-size: 1.8rem;
+      font-weight: bold;
+      color: #d32f2f;
+}
+
+      .listNavegacao{
+        display: flex;
+        gap: 2rem;
+      }
+
+      .listNavegacao{
+        font-weight: 600;
+        transition: collor 0.3s ease;
+      }
+
+      .limknav:hover{
+        color: #d32f2f;
+      }
+
+      .container{
+        padding: 4rem 5%;
+      }
+
+      .tituloSecao{
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .gradeProdutos{
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .cartaoProduto{
+        background-color: #ffffff;
+        border-radius: 8px;
+        padding: 1.5rem;
+        width: 300px;
+        box-shadow: 0.8px 15px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        transition: background-color 0.3s ease;
+      }
+
+      .cartaoProduto:hover{
+        transform: translate(-5px);
+      }
+
+    .rodapePrincipal{
+      background-color: #1a1a1a;
+      color: #ffffff;
+      padding: 3rem 5%;
+      display: flex;
+      justify-content: space-between;
+      flex: wrap;
+      gap: 2rem;
+    }
+
+    .rodapePrincipal h2,
+    .rodapePrincipal h3{
+      color: #ffffff;
+    }
+</style>
 </head>
 <body>
   <!--Cabeçalho do site-->  
@@ -176,41 +289,45 @@
         </p>
       </div>
 
-      <nav>
-        <h3>Mapa do site</h3>
-        <ul>
+      <nav style="flex: 1; max-width: 150px">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem;
+        display: inline-block;">Mapa do site</h3>
+        <ul style="margin-top: 1rem; line-height: 2;">
        <li>
-        <a href="#">Sobre</a>
+        <a href="#" class="linkNav">Sobre</a>
       </li>
        <li>
-        <a href="#">produtos</a>
+        <a href="#"class="linkNav">produtos</a>
       </li>
        <li>
-        <a href="#">Depoimento</a>
+        <a href="#"class="linkNav">Depoimento</a>
       </li>
       ] <li>
-        <a href="#">Contato</a>
+        <a href="#"class="linkNav">Contato</a>
       </li>
       </ul>
       </nav>
 
-      <nav>
-        <h3>informações</h3>
+      <nav  style="flex: 1; max-width: 150px">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem;
+        display: inline-block;">informações</>
         <ul>
             <li>
-                <a href="#">termos de uso</a>
+                <a href="#"class="linkNav">termos de uso</a>
             </li>
              <li>
-                <a href="#">Politica de Privacidade</a>
+                <a href="#"class="linkNav">Politica de Privacidade</a>
             </li>
              <li>
-                <a href="#">Trocas e Devolução</a>
+                <a href="#"class="linkNav">Trocas e Devolução</a>
             </li>
         </ul>
       </nav>
 
-      <div>
-        <h3>Siga-nos</h3>
+      <div  style="flex: 1; max-width: 150px">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem;
+        display: inline-block;">Siga-nos</h3>
+        <div style="display: flex; gap: 1rem;">
         <a href="#">
        <img src="instagram (1).png" alt="Imagem do Instagam" width="30">
         </a>
@@ -224,18 +341,26 @@
       <div>
 
       </div>
-      <div>
-        <h3>Newsletter</h3>
-        <p>
+      <div  style="flex: 1; max-width: 250px">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem;
+        display: inline-block;">Newsletter</h3>
+        <p style="margin-top: 1rem;">
             Receba promoções exclusivas no seu e-mail:
         </p>
-        <form>
-            <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
-            <button type="submit">Assinar</button>
+        <form style="display: flex; margin-top: 1rem;">
+            <input type="email"
+             name="email" 
+             id="email" 
+             placeholder="Digite seu e-mail"
+             style="padding: 0.8rem;border: none; border-radius: 4px 0 0
+             4px; ourtline:width:70%,">
+            <button type="submit" class="botapPrincipal" style="margin-top: 0;border-radius: 0 4px 0;border: none;cursor:
+            pointer,">Assinar</button>
         </form>
       </div>
 
-      <div>
+      <div style="width: 100; text-align:  center; margin-top: 2rem;
+      padding-top: 2rem; border-top: 1px solid #333333;">
         <p>
          Copyright &copy; 2026 Compasso Musical - Todos os direitos reservados. site
          desenvolvimento por Camily Vitoria
